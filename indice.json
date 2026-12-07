@@ -408,7 +408,13 @@
    "titulo": "Evangelho do dia",
    "referencia": "Mt 11,16-19",
    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/evangelho_2026_12_11.mp4"
-  }
+  },
+  "extras": [
+   {
+    "titulo": "Cordeiro de Deus: por que Jesus é chamado de cordeiro na Missa?",
+    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/curiosidade_2026_12_11_cordeiro_de_deus.mp4"
+   }
+  ]
  },
  "2026-12-12": {
   "evangelho": {
