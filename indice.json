@@ -461,7 +461,13 @@
    "titulo": "Evangelho do dia",
    "referencia": "Lc 7,19-23",
    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/evangelho_2026_12_16.mp4"
-  }
+  },
+  "extras": [
+   {
+    "titulo": "Ide em paz: por que a Missa se chama Missa?",
+    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/curiosidade_2026_12_16_ide_em_paz.mp4"
+   }
+  ]
  },
  "2026-12-17": {
   "evangelho": {
