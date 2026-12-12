@@ -441,7 +441,13 @@
    "titulo": "Evangelho do dia",
    "referencia": "Mt 21,23-27",
    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/evangelho_2026_12_14.mp4"
-  }
+  },
+  "extras": [
+   {
+    "titulo": "Santo, Santo, Santo: por que repetimos três vezes na Missa?",
+    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/curiosidade_2026_12_14_santo_santo_santo.mp4"
+   }
+  ]
  },
  "2026-12-15": {
   "evangelho": {
