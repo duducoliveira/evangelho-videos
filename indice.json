@@ -481,7 +481,13 @@
    "titulo": "Evangelho do dia",
    "referencia": "Mt 1,18-24",
    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/evangelho_2026_12_18.mp4"
-  }
+  },
+  "extras": [
+   {
+    "titulo": "Por que o Natal é no dia 25 de dezembro? É festa pagã?",
+    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/curiosidade_2026_12_18_natal_25_de_dezembro.mp4"
+   }
+  ]
  },
  "2026-12-19": {
   "evangelho": {
