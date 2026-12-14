@@ -454,7 +454,13 @@
    "titulo": "Evangelho do dia",
    "referencia": "Mt 21,28-32",
    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/evangelho_2026_12_15.mp4"
-  }
+  },
+  "extras": [
+   {
+    "titulo": "Novena de Natal: começa dia 16 (receba o PDF)",
+    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/extra_2026_12_15_novena_de_natal.mp4"
+   }
+  ]
  },
  "2026-12-16": {
   "evangelho": {
