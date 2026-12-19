@@ -514,7 +514,13 @@
    "titulo": "Evangelho do dia",
    "referencia": "Lc 1,39-45",
    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/evangelho_2026_12_21.mp4"
-  }
+  },
+  "extras": [
+   {
+    "titulo": "O que fazer quando o padre levanta a hóstia? A elevação na Missa",
+    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/curiosidade_2026_12_21_elevacao_da_hostia.mp4"
+   }
+  ]
  },
  "2026-12-24": {
   "evangelho": {
