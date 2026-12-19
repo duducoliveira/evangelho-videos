@@ -534,7 +534,13 @@
    "titulo": "Evangelho do dia",
    "referencia": "Lc 1,57-66",
    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/evangelho_2026_12_23.mp4"
-  }
+  },
+  "extras": [
+   {
+    "titulo": "Oração para a ceia de Natal em família",
+    "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/main/extra_2026_12_23_oracao_da_ceia.mp4"
+   }
+  ]
  },
  "2026-12-24": {
   "evangelho": {
