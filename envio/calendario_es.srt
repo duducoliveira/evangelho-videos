@@ -1,0 +1,851 @@
+1
+00:00:01,500 --> 00:00:04,780
+Dentro de pocos días, el mundo entero va a hacer lo mismo.
+
+2
+00:00:05,050 --> 00:00:08,934
+Contar de diez a cero, lanzar fuegos artificiales y gritar:
+
+3
+00:00:08,934 --> 00:00:10,896
+feliz dos mil veintisiete.
+
+4
+00:00:11,566 --> 00:00:16,263
+En México, en Japón, en la India, en países donde casi nadie es cristiano.
+
+5
+00:00:16,533 --> 00:00:17,804
+El número es el mismo.
+
+6
+00:00:18,474 --> 00:00:20,724
+David estaba ayudando a poner la mesa de
+
+7
+00:00:20,724 --> 00:00:23,450
+la cena y se detuvo con un plato en la mano.
+
+8
+00:00:23,720 --> 00:00:26,129
+Abuela, ¿dos mil veintisiete años después de qué?
+
+9
+00:00:26,799 --> 00:00:28,291
+La abuela Rosa sonrió.
+
+10
+00:00:28,561 --> 00:00:30,448
+Después de un nacimiento, hijo mío.
+
+11
+00:00:30,718 --> 00:00:35,217
+El mundo entero cuenta los años a partir de un niño que nació en una cueva.
+
+12
+00:00:35,887 --> 00:00:37,182
+Pero ¿quién decidió eso?
+
+13
+00:00:37,452 --> 00:00:38,643
+¿Quién hizo la cuenta?
+
+14
+00:00:38,913 --> 00:00:40,602
+¿Y es verdad que la cuenta está mal?
+
+15
+00:00:41,272 --> 00:00:43,055
+Hoy vamos a seguir esta historia.
+
+16
+00:00:43,325 --> 00:00:46,261
+Un monje con una tabla, un error de algunos años,
+
+17
+00:00:46,261 --> 00:00:48,837
+un Papa que borró diez días del calendario,
+
+18
+00:00:48,837 --> 00:00:52,143
+y lo que hace la Iglesia en la noche de fin de año.
+
+19
+00:00:52,813 --> 00:00:57,277
+Y, al final, vas a mirar el número del año nuevo de una manera distinta.
+
+20
+00:00:59,647 --> 00:01:02,092
+Primero, una pregunta que mucha gente se hace.
+
+21
+00:01:02,362 --> 00:01:05,015
+Antes de Cristo, ¿cómo contaba la gente los años?
+
+22
+00:01:05,285 --> 00:01:09,029
+Nadie decía: estamos en el año cincuenta antes de Cristo.
+
+23
+00:01:09,699 --> 00:01:11,668
+Cada pueblo contaba a su manera.
+
+24
+00:01:12,338 --> 00:01:16,500
+Los romanos daban al año el nombre de los dos cónsules que gobernaban.
+
+25
+00:01:16,770 --> 00:01:19,737
+Era como decir: en el año de fulano y mengano.
+
+26
+00:01:20,007 --> 00:01:23,008
+A veces contaban también desde la fundación de Roma.
+
+27
+00:01:23,678 --> 00:01:25,914
+Los griegos contaban por las Olimpiadas.
+
+28
+00:01:26,184 --> 00:01:28,187
+Otros pueblos contaban por el rey.
+
+29
+00:01:28,457 --> 00:01:30,135
+En el tercer año del rey tal.
+
+30
+00:01:30,805 --> 00:01:32,541
+La misma Biblia lo hace así.
+
+31
+00:01:32,811 --> 00:01:38,102
+San Lucas, cuando va a contar el comienzo de la predicación de Juan el Bautista,
+
+32
+00:01:38,102 --> 00:01:41,989
+escribe: en el año quince del imperio de Tiberio César.
+
+33
+00:01:42,659 --> 00:01:44,372
+Esa era la manera normal.
+
+34
+00:01:44,642 --> 00:01:47,190
+Cambiaba el rey, y la cuenta empezaba de nuevo.
+
+35
+00:01:47,860 --> 00:01:49,237
+¿Y los primeros cristianos?
+
+36
+00:01:49,507 --> 00:01:52,020
+Durante siglos, ellos también contaron así.
+
+37
+00:01:52,290 --> 00:01:57,022
+Muchos usaban una cuenta que empezaba en el reinado del emperador Diocleciano.
+
+38
+00:01:57,692 --> 00:01:58,859
+Guarda ese nombre.
+
+39
+00:01:59,129 --> 00:02:04,232
+Diocleciano fue el emperador de la última gran persecución contra los cristianos.
+
+40
+00:02:04,502 --> 00:02:06,610
+Y es por él que comienza nuestra historia.
+
+41
+00:02:08,980 --> 00:02:12,051
+Estamos en Roma, hacia el año quinientos veinticinco.
+
+42
+00:02:12,321 --> 00:02:14,475
+Allí vive un monje llamado Dionisio.
+
+43
+00:02:15,145 --> 00:02:18,135
+Vino de lejos, de una región que hoy está en Rumanía.
+
+44
+00:02:18,405 --> 00:02:23,217
+Era un hombre muy estudioso, y firmaba sus textos de una manera curiosa.
+
+45
+00:02:23,487 --> 00:02:24,689
+Dionisio el Pequeño.
+
+46
+00:02:24,959 --> 00:02:26,150
+Pequeño por humildad.
+
+47
+00:02:26,820 --> 00:02:29,055
+Dionisio recibió un trabajo difícil.
+
+48
+00:02:29,325 --> 00:02:32,684
+Calcular la fecha de la Pascua de los años siguientes,
+
+49
+00:02:32,684 --> 00:02:38,097
+porque la Pascua cambia de día cada año y las iglesias necesitaban celebrar juntas.
+
+50
+00:02:38,767 --> 00:02:41,989
+Preparó una tabla con noventa y cinco años de Pascuas.
+
+51
+00:02:42,659 --> 00:02:46,728
+Pero las tablas antiguas numeraban los años a partir de Diocleciano.
+
+52
+00:02:46,998 --> 00:02:48,618
+Y a Dionisio eso no le gustó.
+
+53
+00:02:48,888 --> 00:02:51,457
+Escribió que no quería guardar en su tabla la
+
+54
+00:02:51,457 --> 00:02:54,676
+memoria de un tirano que persiguió a los cristianos.
+
+55
+00:02:55,346 --> 00:02:57,814
+Entonces hizo algo sencillo, que lo cambió todo.
+
+56
+00:02:58,084 --> 00:03:00,733
+En vez de contar a partir del perseguidor,
+
+57
+00:03:00,733 --> 00:03:05,462
+empezó a contar a partir de la encarnación de Nuestro Señor Jesucristo.
+
+58
+00:03:06,132 --> 00:03:08,913
+En su lengua, el latín, quedó así: anno Dómini.
+
+59
+00:03:09,183 --> 00:03:10,176
+Año del Señor.
+
+60
+00:03:10,846 --> 00:03:14,591
+Dionisio no estaba tratando de cambiar el calendario del mundo.
+
+61
+00:03:14,861 --> 00:03:17,166
+Solo estaba llenando una tabla de Pascuas.
+
+62
+00:03:17,436 --> 00:03:21,250
+Y, durante doscientos años, casi nadie hizo caso de su idea.
+
+63
+00:03:23,620 --> 00:03:25,333
+Ahora, la pregunta que hizo David.
+
+64
+00:03:25,603 --> 00:03:27,083
+¿La cuenta del monje está bien?
+
+65
+00:03:27,753 --> 00:03:30,372
+Dionisio no dejó escrito cómo llegó al número.
+
+66
+00:03:30,642 --> 00:03:33,957
+Y hoy los historiadores dicen que se equivocó por algunos años.
+
+67
+00:03:34,627 --> 00:03:36,351
+La pista está en el Evangelio.
+
+68
+00:03:36,621 --> 00:03:40,157
+San Mateo cuenta que Jesús nació en tiempos del rey Herodes.
+
+69
+00:03:40,427 --> 00:03:42,902
+Y, según las cuentas de los historiadores,
+
+70
+00:03:42,902 --> 00:03:46,099
+Herodes murió hacia el año cuatro antes de Cristo.
+
+71
+00:03:46,769 --> 00:03:50,069
+Por eso, la mayoría de los estudiosos piensa que Jesús
+
+72
+00:03:50,069 --> 00:03:53,741
+nació entre el año seis y el año cuatro antes de Cristo.
+
+73
+00:03:54,011 --> 00:03:55,329
+Suena raro decirlo.
+
+74
+00:03:55,599 --> 00:03:58,078
+Pero es solo el error de la cuenta, que aparece.
+
+75
+00:03:58,748 --> 00:04:00,368
+David abrió mucho los ojos.
+
+76
+00:04:00,638 --> 00:04:02,026
+Entonces, ¿todo está mal?
+
+77
+00:04:02,696 --> 00:04:04,652
+La abuela respondió: no, hijo mío.
+
+78
+00:04:04,922 --> 00:04:08,748
+La Iglesia nunca enseñó que el número del año sea verdad de fe.
+
+79
+00:04:09,018 --> 00:04:12,237
+El Papa Benedicto dieciséis escribió, con toda calma,
+
+80
+00:04:12,237 --> 00:04:15,828
+que Dionisio se equivocó en algunos años en su cálculo.
+
+81
+00:04:16,498 --> 00:04:19,430
+Lo que importa no es el día exacto en el calendario.
+
+82
+00:04:19,700 --> 00:04:20,681
+Es que sucedió.
+
+83
+00:04:20,951 --> 00:04:22,732
+Dios entró en nuestra historia,
+
+84
+00:04:22,732 --> 00:04:26,658
+en un lugar con nombre y en un tiempo con gobernantes conocidos.
+
+85
+00:04:27,328 --> 00:04:28,646
+Y hay otra curiosidad.
+
+86
+00:04:28,916 --> 00:04:30,954
+En esta cuenta no existe el año cero.
+
+87
+00:04:31,224 --> 00:04:36,071
+Al año uno antes de Cristo le sigue directamente el año uno después de Cristo.
+
+88
+00:04:36,341 --> 00:04:40,469
+En la época de Dionisio, Europa ni siquiera usaba el número cero.
+
+89
+00:04:42,839 --> 00:04:47,234
+Si casi nadie hizo caso de la tabla de Dionisio, ¿cómo llegó hasta nosotros?
+
+90
+00:04:47,904 --> 00:04:49,454
+Gracias a otro monje.
+
+91
+00:04:49,724 --> 00:04:51,506
+San Beda, que vivió en Inglaterra.
+
+92
+00:04:51,776 --> 00:04:56,519
+En el año setecientos treinta y uno, terminó una gran historia de su pueblo.
+
+93
+00:04:56,789 --> 00:04:59,884
+Y, para fechar los hechos, usó los años del Señor.
+
+94
+00:05:00,554 --> 00:05:02,220
+Beda también contó hacia atrás.
+
+95
+00:05:02,490 --> 00:05:05,550
+Habló de cosas que sucedieron antes de la encarnación.
+
+96
+00:05:05,820 --> 00:05:07,846
+Estaba naciendo el antes de Cristo.
+
+97
+00:05:08,516 --> 00:05:11,901
+El libro de Beda fue copiado en monasterios de toda Europa.
+
+98
+00:05:12,171 --> 00:05:16,101
+Después, la corte del emperador Carlomagno adoptó la costumbre.
+
+99
+00:05:16,371 --> 00:05:20,429
+Poco a poco, reyes y obispos empezaron a fechar así sus documentos.
+
+100
+00:05:21,099 --> 00:05:22,173
+Fue despacio.
+
+101
+00:05:22,443 --> 00:05:26,269
+Portugal solo adoptó esta cuenta en mil cuatrocientos veintidós.
+
+102
+00:05:26,539 --> 00:05:28,415
+Menos de ochenta años después,
+
+103
+00:05:28,415 --> 00:05:32,792
+los portugueses llegaban a Brasil, contando ya los años del Señor.
+
+104
+00:05:33,462 --> 00:05:35,829
+Y fue en los barcos, en el comercio y en los
+
+105
+00:05:35,829 --> 00:05:38,553
+libros que esta cuenta dio la vuelta al mundo.
+
+106
+00:05:39,223 --> 00:05:43,211
+Hoy, algunos libros escriben antes de la era común y era común.
+
+107
+00:05:43,481 --> 00:05:44,869
+Cambian las palabras.
+
+108
+00:05:45,139 --> 00:05:47,038
+Pero el punto de partida es el mismo.
+
+109
+00:05:47,308 --> 00:05:51,795
+El año uno sigue siendo el que el monje marcó para el nacimiento de Jesús.
+
+110
+00:05:54,165 --> 00:05:55,948
+Faltaba resolver otro problema.
+
+111
+00:05:56,218 --> 00:05:58,453
+No el número del año, sino su tamaño.
+
+112
+00:05:59,123 --> 00:06:03,587
+El calendario que usaba Europa venía de Julio César, de antes de Cristo.
+
+113
+00:06:03,857 --> 00:06:08,391
+Tenía trescientos sesenta y cinco días, y un día más cada cuatro años.
+
+114
+00:06:09,061 --> 00:06:09,927
+Era muy bueno.
+
+115
+00:06:10,197 --> 00:06:11,701
+Pero tenía un error pequeño.
+
+116
+00:06:11,971 --> 00:06:16,005
+El año de César era unos once minutos más largo que el año del sol.
+
+117
+00:06:16,675 --> 00:06:18,307
+Once minutos parecen nada.
+
+118
+00:06:18,577 --> 00:06:22,159
+Pero, en mil seiscientos años, se convirtieron en diez días.
+
+119
+00:06:22,429 --> 00:06:25,326
+La primavera estaba empezando en el día equivocado.
+
+120
+00:06:25,596 --> 00:06:29,306
+Y la fecha de la Pascua, que depende de ella, se iba moviendo de lugar.
+
+121
+00:06:29,976 --> 00:06:33,558
+El Papa Gregorio trece reunió a astrónomos y matemáticos.
+
+122
+00:06:33,828 --> 00:06:37,052
+El proyecto vino de un médico italiano, Luis Lilio,
+
+123
+00:06:37,052 --> 00:06:41,032
+y fue defendido por un sacerdote jesuita, Cristóbal Clavio.
+
+124
+00:06:41,702 --> 00:06:45,656
+En febrero de mil quinientos ochenta y dos, el Papa firmó el cambio.
+
+125
+00:06:45,926 --> 00:06:47,650
+Y traía una orden asombrosa.
+
+126
+00:06:47,920 --> 00:06:51,990
+Aquel año, después del día cuatro de octubre, vendría el día quince.
+
+127
+00:06:52,660 --> 00:06:55,174
+La gente se fue a dormir un jueves, día cuatro.
+
+128
+00:06:55,444 --> 00:06:57,551
+Y despertó el viernes, día quince.
+
+129
+00:06:57,821 --> 00:07:02,146
+Los días del cinco al catorce de octubre de aquel año nunca existieron.
+
+130
+00:07:02,816 --> 00:07:05,992
+Santa Teresa de Ávila murió justamente aquella noche.
+
+131
+00:07:06,262 --> 00:07:08,416
+Por eso su fiesta es el quince de octubre.
+
+132
+00:07:09,086 --> 00:07:13,887
+El Papa también cambió la regla del año bisiesto, para que el error no volviera.
+
+133
+00:07:14,157 --> 00:07:16,857
+Y por eso nuestro calendario se llama gregoriano.
+
+134
+00:07:17,127 --> 00:07:19,037
+El nombre viene del Papa Gregorio.
+
+135
+00:07:19,707 --> 00:07:23,231
+Italia, España, Portugal y Polonia cambiaron enseguida.
+
+136
+00:07:23,501 --> 00:07:25,109
+Los demás países tardaron.
+
+137
+00:07:25,379 --> 00:07:29,147
+Inglaterra solo lo aceptó en mil setecientos cincuenta y dos.
+
+138
+00:07:29,417 --> 00:07:31,467
+Rusia, en mil novecientos dieciocho.
+
+139
+00:07:31,737 --> 00:07:34,030
+Grecia, en mil novecientos veintitrés.
+
+140
+00:07:34,700 --> 00:07:39,315
+Y por eso muchos cristianos ortodoxos celebran la Navidad el siete de enero.
+
+141
+00:07:39,585 --> 00:07:42,645
+Todavía siguen el calendario antiguo en la liturgia.
+
+142
+00:07:45,015 --> 00:07:47,865
+Ana, la mamá de David, entró en la conversación.
+
+143
+00:07:48,135 --> 00:07:51,207
+Vi en internet que el año nuevo es una fiesta pagana.
+
+144
+00:07:51,477 --> 00:07:53,108
+¿Un católico puede celebrarlo?
+
+145
+00:07:53,778 --> 00:07:54,945
+Vamos por partes.
+
+146
+00:07:55,615 --> 00:07:58,582
+Es verdad que el primero de enero viene de los romanos.
+
+147
+00:07:58,852 --> 00:08:01,988
+Enero lleva el nombre de Jano, el dios de dos caras,
+
+148
+00:08:01,988 --> 00:08:05,012
+una mirando hacia atrás y otra hacia adelante.
+
+149
+00:08:05,282 --> 00:08:09,026
+Y era ese día cuando los cónsules de Roma empezaban su gobierno.
+
+150
+00:08:09,696 --> 00:08:12,094
+Pero mira lo que la Iglesia hizo con este día.
+
+151
+00:08:12,364 --> 00:08:14,495
+Cuenta ocho días a partir de la Navidad.
+
+152
+00:08:14,765 --> 00:08:18,741
+Veinticinco de diciembre, más ocho días, da primero de enero.
+
+153
+00:08:19,411 --> 00:08:23,609
+San Lucas cuenta que, al octavo día, el Niño recibió su nombre.
+
+154
+00:08:23,879 --> 00:08:24,605
+Jesús.
+
+155
+00:08:24,875 --> 00:08:26,681
+Que quiere decir Dios salva.
+
+156
+00:08:27,350 --> 00:08:32,047
+Por eso, para la Iglesia, el primero de enero es el octavo día de la Navidad.
+
+157
+00:08:32,317 --> 00:08:35,005
+Es la solemnidad de Santa María, Madre de Dios.
+
+158
+00:08:35,275 --> 00:08:38,753
+En muchos países, es día de ir a Misa, como el domingo.
+
+159
+00:08:39,423 --> 00:08:41,780
+Y desde mil novecientos sesenta y ocho,
+
+160
+00:08:41,780 --> 00:08:46,441
+por decisión de San Pablo sexto, es también la Jornada Mundial de la Paz.
+
+161
+00:08:47,111 --> 00:08:50,368
+Entonces sí, un católico puede celebrar el año nuevo.
+
+162
+00:08:50,638 --> 00:08:53,547
+Con la familia, con la cena, con alegría y gratitud.
+
+163
+00:08:54,217 --> 00:08:56,650
+Lo que no va con la fe son las supersticiones.
+
+164
+00:08:56,920 --> 00:09:01,094
+Creer que el color de la ropa, un amuleto o un ritual van a traer suerte.
+
+165
+00:09:01,364 --> 00:09:02,856
+El Catecismo es claro.
+
+166
+00:09:03,126 --> 00:09:05,083
+Nuestro futuro no está en la suerte.
+
+167
+00:09:05,353 --> 00:09:06,833
+Está en las manos de Dios.
+
+168
+00:09:09,203 --> 00:09:12,181
+La Iglesia tiene su propia manera de pasar de año.
+
+169
+00:09:12,451 --> 00:09:13,816
+Y poca gente la conoce.
+
+170
+00:09:14,486 --> 00:09:17,488
+El treinta y uno de diciembre, en muchas iglesias,
+
+171
+00:09:17,488 --> 00:09:19,960
+el pueblo canta un himno muy antiguo.
+
+172
+00:09:20,230 --> 00:09:21,897
+Ese himno se llama Te Deum.
+
+173
+00:09:22,167 --> 00:09:23,752
+A ti, oh Dios, te alabamos.
+
+174
+00:09:24,022 --> 00:09:26,757
+Es la manera de agradecer todo lo que trajo el año.
+
+175
+00:09:27,426 --> 00:09:30,022
+Y el día primero, la Iglesia canta otro himno.
+
+176
+00:09:30,292 --> 00:09:31,656
+Ven, Espíritu Creador.
+
+177
+00:09:31,926 --> 00:09:34,115
+Para entregar a Dios el año que comienza.
+
+178
+00:09:34,785 --> 00:09:36,893
+Uno para agradecer, otro para pedir.
+
+179
+00:09:37,163 --> 00:09:40,715
+La Iglesia incluso concede indulgencia a quien canta estos
+
+180
+00:09:40,715 --> 00:09:45,006
+himnos en la iglesia en esos días, con las condiciones de siempre.
+
+181
+00:09:45,675 --> 00:09:47,644
+Y hay un detalle todavía más hermoso.
+
+182
+00:09:47,914 --> 00:09:52,100
+En la noche de Pascua, el sacerdote toma el cirio, esa vela grande.
+
+183
+00:09:52,370 --> 00:09:54,198
+Y graba en él los números del año.
+
+184
+00:09:54,468 --> 00:09:57,841
+En dos mil veintisiete, va a grabar dos, cero, dos, siete.
+
+185
+00:09:58,511 --> 00:10:00,909
+Mientras graba, dice: Cristo ayer y hoy.
+
+186
+00:10:01,179 --> 00:10:02,242
+Principio y fin.
+
+187
+00:10:02,512 --> 00:10:04,353
+Suyo es el tiempo y la eternidad.
+
+188
+00:10:05,022 --> 00:10:07,954
+Entonces el número del año no es solo una cuenta.
+
+189
+00:10:08,224 --> 00:10:09,972
+Para la Iglesia, es una oración.
+
+190
+00:10:12,342 --> 00:10:13,765
+Vamos a juntarlo todo.
+
+191
+00:10:14,435 --> 00:10:17,912
+Antes de Cristo, cada pueblo contaba los años por su rey.
+
+192
+00:10:18,182 --> 00:10:21,433
+Un monje humilde, que no quiso recordar a un perseguidor,
+
+193
+00:10:21,433 --> 00:10:23,622
+empezó a contar a partir de Jesús.
+
+194
+00:10:24,292 --> 00:10:26,179
+Se equivocó por algunos años.
+
+195
+00:10:26,449 --> 00:10:28,022
+Otro monje difundió la idea.
+
+196
+00:10:28,292 --> 00:10:31,480
+Un Papa ajustó el reloj con el sol y borró diez días.
+
+197
+00:10:31,750 --> 00:10:34,310
+Y el mundo entero terminó adoptando la cuenta.
+
+198
+00:10:34,980 --> 00:10:38,700
+San Pablo escribió que, al llegar la plenitud de los tiempos,
+
+199
+00:10:38,700 --> 00:10:41,267
+Dios envió a su Hijo, nacido de mujer.
+
+200
+00:10:41,537 --> 00:10:45,247
+La Iglesia lee esta frase justamente el día primero de enero.
+
+201
+00:10:45,917 --> 00:10:47,688
+David se quedó callado un momento.
+
+202
+00:10:47,958 --> 00:10:50,342
+Después dijo: entonces, a medianoche,
+
+203
+00:10:50,342 --> 00:10:54,651
+el mundo entero va a gritar el cumpleaños de Jesús sin saberlo.
+
+204
+00:10:55,321 --> 00:10:56,697
+La abuela Rosa se rio.
+
+205
+00:10:56,967 --> 00:10:58,529
+Más o menos eso, hijo mío.
+
+206
+00:10:58,799 --> 00:11:00,048
+Pero ahora tú lo sabes.
+
+207
+00:11:00,718 --> 00:11:03,690
+A medianoche, cuando todos griten dos mil veintisiete,
+
+208
+00:11:03,690 --> 00:11:05,867
+recuerda de quién habla ese número.
+
+209
+00:11:06,137 --> 00:11:09,382
+Y di bajito: gracias, Señor, por el año que pasó.
+
+210
+00:11:09,652 --> 00:11:11,040
+El año que viene es tuyo.
+
+211
+00:11:11,710 --> 00:11:16,418
+Si este video te ayudó, envíalo a alguien de tu familia antes de fin de año.
+
+212
+00:11:16,688 --> 00:11:19,040
+Y quédate con nosotros, que vienen más historias.
+
+213
+00:11:19,710 --> 00:11:22,026
+Feliz año del Señor dos mil veintisiete.
