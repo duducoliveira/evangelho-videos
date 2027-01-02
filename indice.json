@@ -596,6 +596,11 @@
     "titulo": "Por que três cruzinhas antes do Evangelho: testa, boca e peito?",
     "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/claude/project-thread-wdhuas/curiosidade_2027_01_06_tres_cruzinhas.mp4"
    }
-  ]
+  ],
+  "evangelho": {
+   "titulo": "Evangelho do dia",
+   "referencia": "Mc 6,45-52",
+   "url": "https://raw.githubusercontent.com/duducoliveira/evangelho-videos/claude/project-thread-wdhuas/evangelho_2027_01_06.mp4"
+  }
  }
 }
